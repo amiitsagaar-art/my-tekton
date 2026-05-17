@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Inter:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-primary": "#ffffff", "tertiary-fixed": "#d5e3fd", "on-background": "#191c1e", secondary: "#895025", "tertiary-fixed-dim": "#b9c7e0", "on-secondary": "#ffffff", "on-primary-fixed-variant": "#3f465c", "surface-container-high": "#e6e8ea", "on-secondary-container": "#794319", "on-surface": "#191c1e", tertiary: "#000000", "tertiary-container": "#0d1c2f", "surface-container": "#eceef0", "on-primary-fixed": "#131b2e", "secondary-fixed-dim": "#ffb786", "on-secondary-fixed": "#311300", "surface-bright": "#f7f9fb", error: "#ba1a1a", "secondary-fixed": "#ffdcc6", "on-tertiary": "#ffffff", primary: "#000000", background: "#f7f9fb", "primary-fixed": "#dae2fd", "on-surface-variant": "#45464d", "error-container": "#ffdad6", outline: "#76777d", "surface-container-highest": "#e0e3e5", "on-primary-container": "#7c839b", "outline-variant": "#c6c6cd", "on-tertiary-fixed": "#0d1c2f", "surface-variant": "#e0e3e5", "inverse-surface": "#2d3133", "on-tertiary-container": "#76859b", "primary-container": "#131b2e", "on-secondary-fixed-variant": "#6d3910", "primary-fixed-dim": "#bec6e0", "surface-container-lowest": "#ffffff", "on-error": "#ffffff", "surface-dim": "#d8dadc", "inverse-on-surface": "#eff1f3", "inverse-primary": "#bec6e0", "on-error-container": "#93000a", "surface-container-low": "#f2f4f6", "surface-tint": "#565e74", surface: "#f7f9fb", "on-tertiary-fixed-variant": "#3a485c", "secondary-container": "#ffb37f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"margin-desktop": "40px", "container-max": "1280px", gutter: "24px", "margin-mobile": "16px", unit: "8px"}, fontFamily: {"headline-lg": ["Montserrat"], "headline-lg-mobile": ["Montserrat"], "price-tag": ["Montserrat"], "title-md": ["Montserrat"], "display-lg": ["Montserrat"], "body-lg": ["Inter"], "body-md": ["Inter"], "label-md": ["Inter"], headline: ["Montserrat"], display: ["Montserrat"], body: ["Inter"], label: ["Inter"]}, fontSize: {"headline-lg": ["32px", {lineHeight: "1.2", fontWeight: "700"}], "headline-lg-mobile": ["24px", {lineHeight: "1.2", fontWeight: "700"}], "price-tag": ["16px", {lineHeight: "1", letterSpacing: "0.05em", fontWeight: "700"}], "title-md": ["20px", {lineHeight: "1.4", fontWeight: "600"}], "display-lg": ["48px", {lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700"}], "body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "1.6", fontWeight: "400"}], "label-md": ["14px", {lineHeight: "1.2", letterSpacing: "0.01em", fontWeight: "600"}]}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-[60] bg-surface dark:bg-on-background border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center w-full px-margin-mobile h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container dark:text-primary-fixed" data-icon="menu">menu</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary-container dark:text-primary-fixed">Tekton</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="font-label-md text-label-md text-on-surface">Bhopal Central</p>
+<p class="text-xs text-on-surface-variant">Arera Colony, MP</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHwP3MQuc3dfYasv0Jc8fu8w16DICd9nI2ZQGzmnFsHKcbLHP2y00taBYv9EIpekyJNFEuHeBePzGAHeZpOQ9y9Tnx9DJeJZpCr904r0G4_MDXOzyvS6A75RNw0ApxYh6HLe31oWrwpaqoI10qqcNJ_W138DDyugnyQxPnrdCy2zFeFif3I-88Lr-o20EdgTsl5iYwXXF3dNASYC5e1aXArBhxc1-QRK50NAACntjt6VZXlT0zFML43du5MUqLhSL3u3WXddtamgQ"/>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile pt-6 space-y-8">
+<!-- Search Bar -->
+<section class="relative">
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-xl px-4 py-4 shadow-sm hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant mr-3" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-body-md text-body-md placeholder:text-on-surface-variant" placeholder="Search for 'Electrical' or 'Plumbing'..." type="text"/>
+</div>
+</section>
+<!-- VIP Banner -->
+<section class="relative overflow-hidden bg-primary-container text-on-primary rounded-xl p-6 shadow-lg border border-primary">
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary-fixed mb-1">Tekton VIP Membership</h2>
+<p class="font-body-md text-body-md text-on-primary-container max-w-md">Get priority scheduling and ₹0 visiting charges on all services.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-on-primary text-primary-container px-4 py-2 rounded-lg font-price-tag text-price-tag">
+                        ₹299/month
+                    </div>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-lg font-label-md text-label-md hover:opacity-90 transition-all font-bold">
+                        Join Now
+                    </button>
+</div>
+</div>
+<!-- Aesthetic Background Accents -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary/20 rounded-full blur-3xl"></div>
+<div class="absolute -left-8 -bottom-8 w-32 h-32 bg-primary-fixed/10 rounded-full blur-3xl"></div>
+</section>
+<!-- Categories Bento Grid -->
+<section>
+<div class="flex items-end justify-between mb-4">
+<h3 class="font-title-md text-title-md">Browse Categories</h3>
+<a class="font-label-md text-label-md text-secondary hover:underline" href="#">View All</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary-container" data-icon="plumbing">plumbing</span>
+</div>
+<span class="font-label-md text-label-md">Plumbing</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary-container" data-icon="electrical_services">electrical_services</span>
+</div>
+<span class="font-label-md text-label-md">Electrical</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary-container" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<span class="font-label-md text-label-md">Cleaning</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary-container" data-icon="foundation">foundation</span>
+</div>
+<span class="font-label-md text-label-md">Civil Work</span>
+</div>
+</div>
+</section>
+<!-- Live Now Section -->
+<section>
+<div class="flex items-center gap-2 mb-4">
+<h3 class="font-title-md text-title-md">Live Now</h3>
+<div class="flex items-center bg-green-100 px-2 py-0.5 rounded-full">
+<span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span>
+<span class="text-[10px] font-bold text-green-700 uppercase tracking-wider">Nearby</span>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-4 hide-scrollbar">
+<!-- Partner Card 1 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative h-40 bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional plumber in a clean blue uniform working meticulously on a modern copper pipe installation. The setting is a brightly lit, contemporary residential utility room with high-key lighting. The atmosphere is professional and focused, utilizing a palette of deep navy and clean white to convey reliability and high-end home service quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Vlxh0GWzo5d2a2Jcvkl1GiObZGWucvB0AH5dtHf71PhwZ076SXvfnwsjl6b63v2XiaUcd0A145brSMQC_N0NS5a0Bt6qUPk2hN1a8FnBFwPQvUV_q-8PXcENOsLtNMAeNo6zSeCBhLDkCBBElOgcwFFt9DQ1WTUlpNh6z3PEgzj9s0QtPOfw3ZQEkvHemeyZqMupuN0jVEcJaZG814sJFJz-l0QHmpwFV1Xvym6ajkuHl_9d0IrGgx9v8ilbMmCSs9gEu3o9d2Y"/>
+<div class="absolute top-3 left-3 bg-primary-container/90 backdrop-blur-sm text-on-primary px-3 py-1 rounded-full text-xs font-bold">
+                            4.9 ★ (120+)
+                        </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Rajesh Kumar</h4>
+<p class="text-xs text-on-surface-variant">Master Plumber • 8 yrs exp</p>
+</div>
+<div class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold px-2 py-1 rounded">
+                                ACTIVE
+                            </div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="font-price-tag text-price-tag text-on-surface">₹49 Visit</span>
+<button class="text-secondary font-label-md text-label-md border border-secondary px-4 py-1.5 rounded-lg hover:bg-secondary/5 transition-colors">Book Now</button>
+</div>
+</div>
+</div>
+<!-- Partner Card 2 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative h-40 bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An expert electrician wearing safety gear inspecting a complex high-end electrical panel in a modern luxury apartment. The lighting is crisp and clear, highlighting the precision and technical nature of the work. The color scheme is dominated by technical grays and deep professional blues, evoking a sense of industrial reliability and modern efficiency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDx04wi9FOAzXOtOjktRpcthK4kNAUeLwqaQcqvp4CGh-PQ8P4jQ1KD_OBisTWV6aFvtvVAeuaTNsiOv4NFrkL877UHVBYygJTFyjHTKtUBts2YJ8aPoTVHjMpyJ-9cEjtd54ctYGiwH5Qx2E9OKyfCEXNaB9CjQe_s_M0PMOmt8xB7OBG-tIiNgFAHAG_qAXylNEOfiQVcjS0WvOGXaZRWW4aPjc1QdojaM98z0rdmUWsRDN4cdgvopbOXqzLNCwg_E4Tj-rIfCc"/>
+<div class="absolute top-3 left-3 bg-primary-container/90 backdrop-blur-sm text-on-primary px-3 py-1 rounded-full text-xs font-bold">
+                            4.7 ★ (85+)
+                        </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Anil Sharma</h4>
+<p class="text-xs text-on-surface-variant">Electrical Specialist • 5 yrs exp</p>
+</div>
+<div class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold px-2 py-1 rounded">
+                                ACTIVE
+                            </div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="font-price-tag text-price-tag text-on-surface">₹49 Visit</span>
+<button class="text-secondary font-label-md text-label-md border border-secondary px-4 py-1.5 rounded-lg hover:bg-secondary/5 transition-colors">Book Now</button>
+</div>
+</div>
+</div>
+<!-- Partner Card 3 -->
+<div class="min-w-[280px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="relative h-40 bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional house cleaner using high-end eco-friendly equipment in a minimalist, sun-drenched living room. The aesthetic is clean and bright, with soft morning light illuminating the dust-free surfaces. The color palette features whites, soft creams, and accents of Tekton blue, emphasizing health, premium care, and domestic tranquility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxBz2ia3dLAdBOSTm10E6Zwe1ZC9-wLjJ80e_U6PBBbS3WMwT-LeZAq_AcNmUpZsfOubYOuh64PTEqZkrAMPTUnn6j4VRGcFahO3CS-9WHRH2Se1EFjsNYANKZES_Hx3RNZndOWRGB-pm3hsCKL2SRvjWBlfyv0YnMTnKrZQkj8q62803816GB8RlilcC4-dIKVGi7rxeDkuQe-2DHSo1bp7gn80Y-2pYkD_SGnaCDGplbErM7fkFpY5UwpgCcvPfTq0_DgqiiHk8"/>
+<div class="absolute top-3 left-3 bg-primary-container/90 backdrop-blur-sm text-on-primary px-3 py-1 rounded-full text-xs font-bold">
+                            5.0 ★ (200+)
+                        </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Priya Verma</h4>
+<p class="text-xs text-on-surface-variant">Deep Clean Expert • 10 yrs exp</p>
+</div>
+<div class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold px-2 py-1 rounded">
+                                ACTIVE
+                            </div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<span class="font-price-tag text-price-tag text-on-surface">₹0 Visit</span>
+<button class="text-secondary font-label-md text-label-md border border-secondary px-4 py-1.5 rounded-lg hover:bg-secondary/5 transition-colors">Book Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Bookings -->
+<section>
+<h3 class="font-title-md text-title-md mb-4">Recent Bookings</h3>
+<div class="space-y-3">
+<div class="flex items-center bg-surface-container-lowest p-4 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="plumbing">plumbing</span>
+</div>
+<div class="flex-grow">
+<h5 class="font-label-md text-label-md text-on-surface">Tap Leakage Repair</h5>
+<p class="text-xs text-on-surface-variant">Assigned to: Rajesh Kumar</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] font-bold text-on-primary-fixed bg-primary-fixed px-2 py-1 rounded uppercase">Completed</span>
+<p class="text-xs text-on-surface-variant mt-1">24 Oct, 2023</p>
+</div>
+</div>
+<div class="flex items-center bg-surface-container-lowest p-4 rounded-xl border border-outline-variant shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mr-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="ac_unit">ac_unit</span>
+</div>
+<div class="flex-grow">
+<h5 class="font-label-md text-label-md text-on-surface">AC Servicing</h5>
+<p class="text-xs text-on-surface-variant">Request placed</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] font-bold text-on-secondary-container bg-secondary-fixed px-2 py-1 rounded uppercase">In Progress</span>
+<p class="text-xs text-on-surface-variant mt-1">Today, 09:30 AM</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface-container-lowest dark:bg-on-background shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-secondary-container dark:text-secondary-fixed font-bold bg-secondary-fixed/20 rounded-full px-4 py-1 scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim" href="#">
+<span class="material-symbols-outlined" data-icon="handyman">handyman</span>
+<span class="font-label-md text-label-md">Bookings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-label-md text-label-md">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button (FAB) - Suppression Logic applied (Home screen FAB context: Quick Request) -->
+<button class="fixed right-6 bottom-24 w-14 h-14 bg-secondary-container text-on-secondary rounded-full shadow-2xl flex items-center justify-center active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</body></html>
